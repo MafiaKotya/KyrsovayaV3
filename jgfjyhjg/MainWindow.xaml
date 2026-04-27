@@ -1,0 +1,47 @@
+﻿<Window x:Class="jgfjyhjg.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:jgfjyhjg"
+        mc:Ignorable="d"
+        Title="{Binding Text, ElementName=HeaderTitle}"
+         Height="450" Width="800">
+    <Grid>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width = "Auto"></ColumnDefinition>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="70" ></RowDefinition>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <StackPanel Background="LightBlue" Grid.Row="0" />
+        <StackPanel Background="LightBlue" Grid.Column="1"/>
+
+
+        <StackPanel Grid.Column="0" Grid.Row="1" Background="LightCyan">
+            <Button x:Name="Page1" Content="Клиенты" MinWidth="100" Height="35" Margin="5,5,5,5" Click="Page1_Click"></Button>
+            <Button x:Name="Page2" Content="Машины" MinWidth="100" Height="35" Margin="5,5,5,5" Click="Page2_Click"></Button>
+            <Button x:Name="Page3" Content="Заказы" MinWidth="100" Height="35" Margin="5,5,5,5"
+                Click="Orders_Click">
+            </Button>
+            <Button x:Name="Page4" Content="Детали Заказа" MinWidth="100" Height="35" Margin="5,5,5,5" Click="orderdetail_Click"></Button>
+            <Button x:Name="Page5" Content="Работники" MinWidth="100" Height="35" Margin="5,5,5,5" Click="employee_Click"></Button>
+            <Button x:Name="Page6" Content="Услуги" MinWidth="100" Height="35" Margin="5,5,5,5" Click="Services_Click"></Button>
+            <Button x:Name="Page7" Content="Добавить заказ" MinWidth="100" Height="35" Margin="5,5,5,5"></Button>
+        </StackPanel>
+        <Frame x:Name ="MyFrame" Grid.Column="1" Grid.Row="1" Background="AliceBlue"></Frame>
+        <TextBlock x:Name="HeaderTitle" 
+            Grid.Row ="0"
+               Grid.Column="1" 
+               HorizontalAlignment="Center" 
+               VerticalAlignment="Center"
+               FontSize="30">Автомастерская</TextBlock>
+
+
+    
+    </Grid>
+</Window>
